@@ -1,0 +1,81 @@
+# Python and native build outputs
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+*.so
+*.o
+*.a
+*.dylib
+*.dll
+*.ninja
+.ninja_deps
+.ninja_log
+CMakeCache.txt
+CMakeFiles/
+compile_commands.json
+
+# Local environments and credentials
+.venv*/
+.env
+.env.*
+
+# Evaluation outputs and local investigations
+/runs/
+/artifacts/
+/weights/
+/.migration/
+/logs/
+/reports/
+/outputs/
+.cache/
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*.log
+
+# Agent/editor files and working copies
+[Aa][Gg][Ee][Nn][Tt].md
+[Aa][Gg][Ee][Nn][Tt][Ss].md
+[Gg][Ll][Oo][Ss][Ss][Aa][Rr][Yy].md
+CLAUDE.md
+GEMINI.md
+.claude/
+.codex/
+.agents/
+.vscode/
+.idea/
+.coderabbit.yaml
+.kdbgrc.*
+.DS_Store
+*.orig
+*.rej
+*.prehip
+*.bak
+*.tmp
+*.swp
+*.swo
+*~
+
+# One-off migration records are not release documentation.
+# Do not ignore JSON globally: model configs and source manifests are required.
+/docs/*audit*.json
+/docs/*validation*.json
+/docs/migration-status.md
+/env/*observed*.json
+/scripts/create_*_smoke.py
+/third_party/vipe/:/
+
+/.envs/
+
+/third_party/vipe/wrb-build.json
+
+# Local work records
+/docs/adr/
+/docs/*-validation.md
+
+# Local reference source bundles
+/baselines/

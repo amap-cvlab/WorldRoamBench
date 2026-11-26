@@ -1,0 +1,12 @@
+{
+  "revision": "3229e9b7de1770c8ad17c316f8e349982de509f8",
+  "files": {
+    "model.py": "695372fe66630656b158bd2697e9874a5919c255cc8d90a0b9bd60e3fb833461",
+    "LICENSE": "8e293fb7c93586fb19294bcae2096755b467e465b010b1547f5658a3df1682ab",
+    "README.md": "4da09dd42c24aed50247772bf4fd3555bd97a105b0aa8df01f0273870e43983e",
+    "serialization/__init__.py": "1e3aa8d47116a3d6cc86e816420483c496f4caac03efe8395f90b0aac5e97597",
+    "serialization/default.py": "3d20c6cd07bcdf770740f2188a790d23707ab55d67d9b69d5ac763921d3f1084",
+    "serialization/hilbert.py": "7166e14531407d93e151749f3b2cade69690516cea0d6a7a5968a3273770cc36",
+    "serialization/z_order.py": "e94d7aebff6b1fbf92eb9d0ac8cdb7c62fe4d13f17c7255bbc5be96661190fac"
+  }
+}

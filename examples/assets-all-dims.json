@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "_comment": "Pinned file weights and ViPE Torch cache. Prepare the two ViPE HF snapshots and benchmark dataset separately; see docs/asset-downloads.md.",
+  "assets": [
+    {
+      "name": "visual.musiq",
+      "source": "https://huggingface.co/chaofengc/IQA-PyTorch/resolve/0df2df423c65f6a64209309695f3845727431027/musiq_spaq_ckpt-358bb6af.pth",
+      "sha256": "358bb6af275e28ea56821d44fb55c6cb83645db11f394d3ad65b2d149965ab50",
+      "destination": "visual/musiq_spaq_ckpt-358bb6af.pth"
+    },
+    {
+      "name": "visual.clip",
+      "source": "https://openaipublic.azureedge.net/clip/models/b8cca3fd41ae0c99ba7e8951adf17d267cdb84cd88be6f7c2e0eca1737a03836/ViT-L-14.pt",
+      "sha256": "b8cca3fd41ae0c99ba7e8951adf17d267cdb84cd88be6f7c2e0eca1737a03836",
+      "destination": "visual/ViT-L-14.pt"
+    },
+    {
+      "name": "visual.aesthetic",
+      "source": "https://raw.githubusercontent.com/LAION-AI/aesthetic-predictor/6d122adad522ab246644d9dc1c6d7a3810ee255f/sa_0_4_vit_l_14_linear.pth",
+      "sha256": "2cd4e60f4f24ae3bcd57b847b13c1f3ba27edc28cc1a7f9ce74ee9f421243cba",
+      "destination": "visual/sa_0_4_vit_l_14_linear.pth"
+    },
+    {
+      "name": "megasam.checkpoint",
+      "source": "https://raw.githubusercontent.com/mega-sam/mega-sam/a27b4e633c5cc0828a62ed943ef9f6505705fd3f/checkpoints/megasam_final.pth",
+      "sha256": "f386b79d7cf41ac3c339ec4364a40378a1529a9cee74271bedf5eb10e43e748a",
+      "destination": "megasam/megasam_final.pth"
+    },
+    {
+      "name": "sam2.checkpoint",
+      "source": "https://huggingface.co/facebook/sam2.1-hiera-large/resolve/665f8e2ad61cf5f53d65644ff27c8ee525124610/sam2.1_hiera_large.pt",
+      "sha256": "2647878d5dfa5098f2f8649825738a9345572bae2d4350a2468587ece47dd318",
+      "destination": "sam2/sam2.1_hiera_large.pt"
+    },
+    {
+      "name": "lpips.alexnet",
+      "source": "https://download.pytorch.org/models/alexnet-owt-7be5be79.pth",
+      "sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
+      "destination": "torch/hub/checkpoints/alexnet-owt-7be5be79.pth"
+    },
+    {
+      "name": "ptv3.scannet",
+      "source": "https://huggingface.co/Pointcept/PointTransformerV3/resolve/5e25cfaf759289b03db1f90f143b3dc5172929d3/scannet-semseg-pt-v3m1-0-base/model/model_best.pth",
+      "sha256": "40206376ff2f83f48e4d1bc27d5c5d96be7c87c5d11eb45fe7be501959040e7f",
+      "destination": "ptv3/model_best.pth"
+    },
+    {
+      "name": "dav3.config.json",
+      "source": "https://huggingface.co/depth-anything/DA3-GIANT/resolve/7cd62ae9315b9dff094d2d300e4ad012640607dd/config.json",
+      "sha256": "74626a50d6dee2a11820291a4305c1a34aa5adc4f7260908bbdbc9a939ba8e93",
+      "destination": "dav3/config.json"
+    },
+    {
+      "name": "dav3.model.safetensors",
+      "source": "https://huggingface.co/depth-anything/DA3-GIANT/resolve/7cd62ae9315b9dff094d2d300e4ad012640607dd/model.safetensors",
+      "sha256": "1e47a08338ca73a6d6a21d37fd060b26b993b672bc6ddf6295fe474df2592001",
+      "destination": "dav3/model.safetensors"
+    },
+    {
+      "name": "segformer.config.json",
+      "source": "https://huggingface.co/nvidia/segformer-b2-finetuned-ade-512-512/resolve/de01bae28967510f9ddd496c60a969357195400c/config.json",
+      "sha256": "ee7400840fdb1e5045f0b2eba78bf053df8e33a309c4acec31705a48c8cc5c00",
+      "destination": "segformer/config.json"
+    },
+    {
+      "name": "segformer.preprocessor_config.json",
+      "source": "https://huggingface.co/nvidia/segformer-b2-finetuned-ade-512-512/resolve/de01bae28967510f9ddd496c60a969357195400c/preprocessor_config.json",
+      "sha256": "8039d1d210abaa7117ad78e58cdfd6141a2ec72c03dae891b3cd76737e422c6c",
+      "destination": "segformer/preprocessor_config.json"
+    },
+    {
+      "name": "segformer.pytorch_model.bin",
+      "source": "https://huggingface.co/nvidia/segformer-b2-finetuned-ade-512-512/resolve/de01bae28967510f9ddd496c60a969357195400c/pytorch_model.bin",
+      "sha256": "187ca07bea003a5717c63d04ea90b07f33cd033c0ebf44b4b89fce5070d6c8f3",
+      "destination": "segformer/pytorch_model.bin"
+    },
+    {
+      "name": "vipe.geocalib",
+      "source": "https://github.com/cvg/GeoCalib/releases/download/v1.0/geocalib-pinhole.tar",
+      "sha256": "86d6aeacd8bbd974c59ce39f61854e00d36911c732ad89be471476fd708722ac",
+      "destination": "torch/hub/geocalib/pinhole.tar"
+    },
+    {
+      "name": "vipe.sam",
+      "source": "https://dl.fbaipublicfiles.com/segment_anything/sam_vit_b_01ec64.pth",
+      "sha256": "ec2df62732614e57411cdcf32a23ffdf28910380d03139ee0f4fcbe91eb8c912",
+      "destination": "torch/hub/sam/sam_vit_b_01ec64.pth"
+    },
+    {
+      "name": "vipe.droid",
+      "source": "https://huggingface.co/vslamlab/droidslam/resolve/f2a572c097c81bfb60cec48a0876fc12f7bc1b28/droid.pth",
+      "sha256": "46476ef64cde45a97504910d6f3de2eef7b398ec1c6e4e668815c29076024526",
+      "destination": "torch/hub/droid_slam/droid.pth",
+      "source_note": "Third-party mirror; SHA-256 matches the reference checkpoint.",
+      "upstream": "https://drive.google.com/file/d/1PpqVt1H4maBa_GbPJp4NwxRsd9jk-elh/view"
+    },
+    {
+      "name": "vipe.aot",
+      "source": "https://huggingface.co/RaphaelLiu/EvalCrafter-Models/resolve/a37c2e7e372fe99c94fd6b94098328091a5ba515/ckpt/R50_DeAOTL_PRE_YTB_DAV.pth",
+      "sha256": "7e8a8d83310739bac02817f6bf48b6bbe2bbd7d5325722f1084088eb3aee1e06",
+      "destination": "torch/hub/aot/R50_DeAOTL_PRE_YTB_DAV.pth",
+      "source_note": "Third-party mirror; SHA-256 matches the reference checkpoint.",
+      "upstream": "https://drive.google.com/file/d/1QoChMkTVxdYZ_eBlZhK2acq9KMQZccPJ/view"
+    },
+    {
+      "name": "vipe.groundingdino",
+      "source": "https://huggingface.co/ShilongLiu/GroundingDINO/resolve/a94c9b567a2a374598f05c584e96798a170c56fb/groundingdino_swint_ogc.pth",
+      "sha256": "3b3ca2563c77c69f651d7bd133e97139c186df06231157a64c507099c52bc799",
+      "destination": "torch/hub/checkpoints/groundingdino_swint_ogc.pth"
+    },
+    {
+      "name": "vipe.vda",
+      "source": "https://huggingface.co/depth-anything/Video-Depth-Anything-Small/resolve/256875362cff76724b920335dfb4b29dd611f66e/video_depth_anything_vits.pth",
+      "sha256": "13379300b739e659f076a59d52e9801bd8d38c541a7e71f73bbca4dcfb013609",
+      "destination": "torch/hub/checkpoints/video_depth_anything_vits.pth"
+    }
+  ]
+}

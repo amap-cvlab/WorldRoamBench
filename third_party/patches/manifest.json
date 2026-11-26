@@ -1,0 +1,212 @@
+{
+  "megasam-torch28-compat-0": {
+    "file": "third_party/mega-sam/base/src/altcorr_kernel.cu",
+    "before_sha256": "27029f5948a2cfb9555a51a67766268e7478e8dd88f28e18369040d6741ea3b2",
+    "after_sha256": "6d9091e85999f641a830e98083dfda22fa0ae0f7ec67a32fdd3153c00807ca23",
+    "reason": "Replace deprecated tensor.type() (removed in PyTorch 2.8) with tensor.scalar_type() in dispatch macros, and tensor.type().is_cuda() with tensor.is_cuda(); no behavior change."
+  },
+  "megasam-torch28-compat-1": {
+    "file": "third_party/mega-sam/base/src/correlation_kernels.cu",
+    "before_sha256": "015fef8fa530a7c55825bcbd8a6dca0b8eca42574b6c8d38d5c206a4edcfd3c6",
+    "after_sha256": "24ae2be34864bd6358d0aff899a9939cb06a378767785416e7ea96d77c6828d3",
+    "reason": "Replace deprecated tensor.type() (removed in PyTorch 2.8) with tensor.scalar_type() in dispatch macros, and tensor.type().is_cuda() with tensor.is_cuda(); no behavior change."
+  },
+  "megasam-torch28-compat-2": {
+    "file": "third_party/mega-sam/base/thirdparty/lietorch/lietorch/extras/corr_index_kernel.cu",
+    "before_sha256": "7432aba780651e8d652082c489ee5068e94b6e7eb49c4bfd590731cabea39b5c",
+    "after_sha256": "3a9ae5c923f3379d6af9182c69bdaa502ab04e8925fdd3fc172bb78784cb21d9",
+    "reason": "Replace deprecated tensor.type() (removed in PyTorch 2.8) with tensor.scalar_type() in dispatch macros, and tensor.type().is_cuda() with tensor.is_cuda(); no behavior change."
+  },
+  "megasam-torch28-compat-3": {
+    "file": "third_party/mega-sam/base/thirdparty/lietorch/lietorch/extras/extras.cpp",
+    "before_sha256": "b580e047d50f63dbc7b2229e00b2d7025a44d6c6aa313473c97c4648f0d68d4e",
+    "after_sha256": "e37a1aa9ffb5a39bcf5252e7ff4fcb265d63376735ef62381a15a0278087035f",
+    "reason": "Replace deprecated tensor.type() (removed in PyTorch 2.8) with tensor.scalar_type() in dispatch macros, and tensor.type().is_cuda() with tensor.is_cuda(); no behavior change."
+  },
+  "megasam-torch28-compat-4": {
+    "file": "third_party/mega-sam/base/thirdparty/lietorch/lietorch/src/lietorch_cpu.cpp",
+    "before_sha256": "87ed2479b77673cbf314026035bec66662ee6ad57d5f06e8046e11e7b9a061c9",
+    "after_sha256": "99324b0f8c038ced2d68e06316cccc3c3df6cf7ba6ac61845933f586bba3c49a",
+    "reason": "Replace deprecated tensor.type() (removed in PyTorch 2.8) with tensor.scalar_type() in dispatch macros, and tensor.type().is_cuda() with tensor.is_cuda(); no behavior change."
+  },
+  "megasam-torch28-compat-5": {
+    "file": "third_party/mega-sam/base/thirdparty/lietorch/lietorch/src/lietorch_gpu.cu",
+    "before_sha256": "f9a9d7d7f5e72fedb2eb0360015b2db5f840db45365d23d78c9792ec6de1eb44",
+    "after_sha256": "2cc23d8df76215de76f7d46f6b8ec1af1c7384940df76d1bb590e6945ef89a37",
+    "reason": "Replace deprecated tensor.type() (removed in PyTorch 2.8) with tensor.scalar_type() in dispatch macros, and tensor.type().is_cuda() with tensor.is_cuda(); no behavior change."
+  },
+  "cuda-arch-8": {
+    "file": "third_party/mega-sam/base/setup.py",
+    "before_sha256": "eebd81e449bd73e54b9e3b05f184fdd1aecc8e55f3e34b484bfdcea717f87cce",
+    "after_sha256": "7eb2c370ea7ecc4ecb7910a4ce36b3e299af150828649c1ed5634f91095667b1",
+    "reason": "Support sm_90 and standard TORCH_CUDA_ARCH_LIST syntax."
+  },
+  "cuda-arch-9": {
+    "file": "third_party/mega-sam/base/thirdparty/lietorch/setup.py",
+    "before_sha256": "f10eba30b02e62667160174ed16d886efa8b5666836db538be8bd6d89d1f0990",
+    "after_sha256": "7010a00ecf59667f0ade24971deedc40afceee8b41de2034100daaf211456258",
+    "reason": "Support sm_90 and standard TORCH_CUDA_ARCH_LIST syntax."
+  },
+  "vipe16-csrc/corr_ext/correlation.cpp": {
+    "file": "third_party/vipe/csrc/corr_ext/correlation.cpp",
+    "before_sha256": "a875b8638742a1fb3517ea788d87590ea7278731f0dd00660433388f41e20836",
+    "after_sha256": "5f4c1b704e5596aae47947e14735bc9f6bf076e103ba482b9160148bdcf6c549",
+    "reason": "Pinned ViPE platform/build or cache-path compatibility."
+  },
+  "vipe16-csrc/corr_ext/correlation_cuda_kernel.cu": {
+    "file": "third_party/vipe/csrc/corr_ext/correlation_cuda_kernel.cu",
+    "before_sha256": "02d4dbcc294c560b46d202e0013295f7e111490e3f5c48308746c914d3d2f27c",
+    "after_sha256": "604773e5c3222e5dce86dc1f89abc6ad6f5c3033c8e2a7ba5b69e6eeed97c4a4",
+    "reason": "Pinned ViPE platform/build or cache-path compatibility."
+  },
+  "vipe16-csrc/corr_ext/correlation_sampler.cpp": {
+    "file": "third_party/vipe/csrc/corr_ext/correlation_sampler.cpp",
+    "before_sha256": "157504298a418522cd572d3bb658343b172926a055bc1466b7b23b199ea2ad73",
+    "after_sha256": "db28aa8f77915f3a6cb3b7d1a9aedd23205ce7a510f961c4e0f0ef76f9be0cbd",
+    "reason": "Pinned ViPE platform/build or cache-path compatibility."
+  },
+  "vipe16-csrc/droid_net_ext/altcorr_kernel.cu": {
+    "file": "third_party/vipe/csrc/droid_net_ext/altcorr_kernel.cu",
+    "before_sha256": "a317b4f7bdf5ce3968896369e21f8ea5eb4db456c681a45c7dbf0746a658349f",
+    "after_sha256": "7dcd25911b2017f921f3b844e8e1b4f6350323d67c36a50f1398ef0f87fb5fc7",
+    "reason": "Pinned ViPE platform/build or cache-path compatibility."
+  },
+  "vipe16-csrc/droid_net_ext/correlation_kernels.cu": {
+    "file": "third_party/vipe/csrc/droid_net_ext/correlation_kernels.cu",
+    "before_sha256": "f7ad1bd4f19071736f0287c0a55dbb98367e1f82274da60a56ede81f972bd258",
+    "after_sha256": "414242ab98c473e6f3e120a9d86adabf4d720c992505e8a4def93659e268d827",
+    "reason": "Pinned ViPE platform/build or cache-path compatibility."
+  },
+  "vipe16-csrc/grounding_dino_ext/ms_deform_attn_cuda.cu": {
+    "file": "third_party/vipe/csrc/grounding_dino_ext/ms_deform_attn_cuda.cu",
+    "before_sha256": "af1722569e95244ac0a1760867feb6ff403b11a92663c65307e2cb8fc66102b8",
+    "after_sha256": "ff137b9587fe393c4edb513fe795ae278937f456a3749b14d2cd81ada62b20b7",
+    "reason": "Pinned ViPE platform/build or cache-path compatibility."
+  },
+  "vipe16-csrc/grounding_dino_ext/ms_deform_im2col_cuda.cuh": {
+    "file": "third_party/vipe/csrc/grounding_dino_ext/ms_deform_im2col_cuda.cuh",
+    "before_sha256": "84268f3b1130f4e74a50e17467574947ec58fbcda87de3403b257a6ee97ea359",
+    "after_sha256": "74f425b925aff5d7e079f652d49e5067c6485fa9d058e3ab0988d75e2edb7e00",
+    "reason": "Pinned ViPE platform/build or cache-path compatibility."
+  },
+  "vipe16-csrc/lietorch_ext/lietorch.cpp": {
+    "file": "third_party/vipe/csrc/lietorch_ext/lietorch.cpp",
+    "before_sha256": "5613898b099981b770846252a6503aa799241459f307db35c1459e7c376f9dc3",
+    "after_sha256": "fad1a5b041a0a2471841dcf962ca6e0b3bc242d5c8fe71dc029c97a1abd26f71",
+    "reason": "Pinned ViPE platform/build or cache-path compatibility."
+  },
+  "vipe16-csrc/lietorch_ext/lietorch_gpu.cu": {
+    "file": "third_party/vipe/csrc/lietorch_ext/lietorch_gpu.cu",
+    "before_sha256": "6673bda2b5b0aea7cf7586b6c068c6dfff8836af99acfad3456c2578288428b0",
+    "after_sha256": "8088458fc1eb7bb84eb9055152e5cb01030e8fba1341eecf6793c6d6f551ba66",
+    "reason": "Pinned ViPE platform/build or cache-path compatibility."
+  },
+  "vipe16-csrc/lietorch_ext/lietorch_gpu.h": {
+    "file": "third_party/vipe/csrc/lietorch_ext/lietorch_gpu.h",
+    "before_sha256": "6fb403263bdfe7b878f50f058fcf6c75a75f303b004503b28ef04cb7a369857b",
+    "after_sha256": "e1e11c8dfc6398266d6293c0aba4fd87bf48d17f626420e9a76bf4884985b08d",
+    "reason": "Pinned ViPE platform/build or cache-path compatibility."
+  },
+  "vipe16-csrc/lietorch_ext/rxso3.h": {
+    "file": "third_party/vipe/csrc/lietorch_ext/rxso3.h",
+    "before_sha256": "5bdfca3e113c0a4b28d5a297910939b8aa8d8f9c9fe8317a8b6caab02ffd5a2b",
+    "after_sha256": "eaecb95feafdbd9bb8fdb648ccf2ec52f3b70b4d9d4b730ed795f3e68a0246e0",
+    "reason": "Pinned ViPE platform/build or cache-path compatibility."
+  },
+  "vipe16-csrc/lietorch_ext/se3.h": {
+    "file": "third_party/vipe/csrc/lietorch_ext/se3.h",
+    "before_sha256": "bff6a57bd24f6b1d71534ec61652945cbf671f172d6cc1d85cc847f7284b4a79",
+    "after_sha256": "8b6c8ff8fe0b6073595cd6a8994054189a0943dd7a8e66d74780c2a6d6a2d8da",
+    "reason": "Pinned ViPE platform/build or cache-path compatibility."
+  },
+  "vipe16-csrc/lietorch_ext/so3.h": {
+    "file": "third_party/vipe/csrc/lietorch_ext/so3.h",
+    "before_sha256": "eb62d41067a3545c43364c32d40740783589fecd944ae21537686d2daae8f5ff",
+    "after_sha256": "ddef2a010579751b22d165cf0fba999b559be1b1f7ae4583c52b6fbdecc92132",
+    "reason": "Pinned ViPE platform/build or cache-path compatibility."
+  },
+  "vipe16-csrc/scatter_ext/cuda/atomics.cuh": {
+    "file": "third_party/vipe/csrc/scatter_ext/cuda/atomics.cuh",
+    "before_sha256": "98e15b138c2d37ebc0253f73842b0dabac0ff0d8afa0db36bdcca2df570a5e65",
+    "after_sha256": "29a1615eda4df8856ff02ab9d21fcbd7078d604a7d5ac494beef747894e1a581",
+    "reason": "Pinned ViPE platform/build or cache-path compatibility."
+  },
+  "vipe16-csrc/scatter_ext/cuda/reducer.cuh": {
+    "file": "third_party/vipe/csrc/scatter_ext/cuda/reducer.cuh",
+    "before_sha256": "950e7a4da4ee023f04328252fe3557d820d4e733c2e7565c87a9b8ab9cc697bf",
+    "after_sha256": "502b97de6e8fb607316423ffffbfd3b6c9075d71d8fa180dcce1f92db62c9329",
+    "reason": "Pinned ViPE platform/build or cache-path compatibility."
+  },
+  "vipe16-csrc/scatter_ext/cuda/scatter_cuda.cu": {
+    "file": "third_party/vipe/csrc/scatter_ext/cuda/scatter_cuda.cu",
+    "before_sha256": "aea4d6e2ab1550f5f456f35c32e4df423a21a03d5c389fefe81632fdd71c9c55",
+    "after_sha256": "ebfbf841d6f3e2ec9f576f0768dcc2e4aef80fba47746abc168e68de78af4727",
+    "reason": "Pinned ViPE platform/build or cache-path compatibility."
+  },
+  "vipe16-csrc/scatter_ext/cuda/utils.cuh": {
+    "file": "third_party/vipe/csrc/scatter_ext/cuda/utils.cuh",
+    "before_sha256": "bed0703dddb9d23c75b7966d353fa7f9ab31938dc4c8886a7128e0d0c0d62b75",
+    "after_sha256": "884fe049bb65d67a0c5f110c919425552145ff8393c68ddc3be148ec64f759b1",
+    "reason": "Pinned ViPE platform/build or cache-path compatibility."
+  },
+  "vipe16-csrc/scatter_ext/scatter.cpp": {
+    "file": "third_party/vipe/csrc/scatter_ext/scatter.cpp",
+    "before_sha256": "d00b9c471d35cd7a41702c2a83870e27b03555a3a7ed159908baab0c2144f9d3",
+    "after_sha256": "c1e47b01a1e675efc7aa60d9b472334c237305ffdd6ce40a1275f12764d6d6a4",
+    "reason": "Pinned ViPE platform/build or cache-path compatibility."
+  },
+  "vipe16-csrc/slam_ext/geom_kernels.cu": {
+    "file": "third_party/vipe/csrc/slam_ext/geom_kernels.cu",
+    "before_sha256": "0e4d0da880c52e1e96060935583400004a68c1d44333f5d0b52baa5aaa55599a",
+    "after_sha256": "80a7922e3fb19b880ffe101ac1311db049266cf513bca0d69186738d0ca0a091",
+    "reason": "Pinned ViPE platform/build or cache-path compatibility."
+  },
+  "vipe16-csrc/utils_ext/cuda_kdtree.cu": {
+    "file": "third_party/vipe/csrc/utils_ext/cuda_kdtree.cu",
+    "before_sha256": "c18d16308d3546fd33ea461969ec46d0bb272c91c232c516d3215424a467a5e6",
+    "after_sha256": "d7be47c39129beaf85f67b7c2e84559e64df7805d11cf7ac29b39703fa4c3ea0",
+    "reason": "Pinned ViPE platform/build or cache-path compatibility."
+  },
+  "vipe16-csrc/utils_ext/knn.cu": {
+    "file": "third_party/vipe/csrc/utils_ext/knn.cu",
+    "before_sha256": "adefff87d0d53a23dc3bfc51074d6b4a1e6bbf049e33b519a4a9c52a15707f35",
+    "after_sha256": "baa29d664c8d8ad9fa6fff35d609cefb6813b69224513e4dd8352a1244bd2b69",
+    "reason": "Pinned ViPE platform/build or cache-path compatibility."
+  },
+  "vipe16-csrc/utils_ext/math_util.h": {
+    "file": "third_party/vipe/csrc/utils_ext/math_util.h",
+    "before_sha256": "11cf33367c28c87a47fffd847c604ead608a6e0d71f9132693c3ba95cf5da9b7",
+    "after_sha256": "cc31790f74bb65992784415b242680af0250ddec4fc35335a94a0541c57dabe5",
+    "reason": "Pinned ViPE platform/build or cache-path compatibility."
+  },
+  "vipe16-csrc/utils_ext/platform.h": {
+    "file": "third_party/vipe/csrc/utils_ext/platform.h",
+    "before_sha256": "bc0b51b9e4ce3a24d84670f59ceba9bcb6b7f298cea47ecf87820a9e1674bf30",
+    "after_sha256": "ee0684a2657949e87469d4aa058424056d8e2ae7f3340932e438ae36e95b660b",
+    "reason": "Pinned ViPE platform/build or cache-path compatibility."
+  },
+  "vipe16-setup.py": {
+    "file": "third_party/vipe/setup.py",
+    "before_sha256": "e58f46bd59b429ffaf16d1ab38d1efb370f84f9d707473091907e03831459f51",
+    "after_sha256": "b2193166f24dff7e757b3a6014281fd80e660902878eaf0b209e6bd3f51d8865",
+    "reason": "Pinned ViPE platform/build or cache-path compatibility."
+  },
+  "vipe16-vipe/ext/specs.py": {
+    "file": "third_party/vipe/vipe/ext/specs.py",
+    "before_sha256": "6fbd85c08bf25de12f6e62cd44ef5a62fd7b07c3a0a7610fa7c50be3e6186044",
+    "after_sha256": "86750498a89ac88d506b013c2ff70c730923746267f7c3056174f3f07e694b94",
+    "reason": "Use the pinned native build and portable Eigen include paths."
+  },
+  "vipe16-vipe/utils/cache_paths.py": {
+    "file": "third_party/vipe/vipe/utils/cache_paths.py",
+    "before_sha256": "d977367ef5fe8a358455f33f9b6305eb80096830ed0d6698787eba90bf3ef454",
+    "after_sha256": "ea4b405e31764200d835602c9c36a29e8b1a5086a7e6c49409c16ebb483c37d8",
+    "reason": "Pinned ViPE platform/build or cache-path compatibility."
+  },
+  "vipe16-vipe/ext/__init__.py": {
+    "file": "third_party/vipe/vipe/ext/__init__.py",
+    "before_sha256": "c1429e37253150698294c97ccb5212bebeac02ece58656eca4d56806cda24083",
+    "after_sha256": "cc9f655e5f882499c111cfd6ec711dcfd017a387d4befdf130e96600d0889e4e",
+    "reason": "Use the pinned native build and portable Eigen include paths."
+  }
+}

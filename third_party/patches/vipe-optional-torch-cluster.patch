@@ -1,0 +1,11 @@
+--- a/vipe/priors/depth/priorda/sparse_sampler.py
++++ b/vipe/priors/depth/priorda/sparse_sampler.py
+@@ -14,7 +14,7 @@
+ 
+ try:
+     import torch_cluster
+-except ImportError:
++except (ImportError, OSError):
+     torch_cluster = None
+ 
+ 

@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "platform": "cuda",
+  "assets": {
+    "base_bank": "/your/path/data/base-bank",
+    "metainfo": "/your/path/data/metainfo",
+    "visual_weights": "/your/path/weights/visual"
+  },
+  "weights": {
+    "megasam": "/your/path/weights/megasam/megasam_final.pth",
+    "dav3": "/your/path/weights/DA3-GIANT",
+    "hf_cache": "/your/path/weights/huggingface",
+    "torch_cache": "/your/path/weights/torch",
+    "segformer": "/your/path/weights/segformer",
+    "sam2": "/your/path/weights/sam2/sam2.1_hiera_large.pt",
+    "torch_home": "/your/path/weights/torch",
+    "ptv3": "/your/path/weights/ptv3/model_best.pth"
+  },
+  "runtimes": {
+    "models": "/your/path/WorldRoamBench/.envs/models/bin/python",
+    "megasam": "/your/path/WorldRoamBench/.envs/megasam/bin/python",
+    "vipe": "/your/path/WorldRoamBench/.envs/vipe/bin/python",
+    "memory": "/your/path/WorldRoamBench/.envs/memory/bin/python"
+  },
+  "vlm": {
+    "base_url": "https://your-openai-compatible-endpoint/v1"
+  }
+}
