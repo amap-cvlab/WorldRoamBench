@@ -171,9 +171,11 @@ CLI exit codes are **0** for a completed request, **2** for partial completion, 
 | [scripts/](scripts) | Environment setup and diagnostic utilities |
 | [third_party/](third_party) | Backend snapshots and compatibility patches |
 
-## 📚 Third-party software
+## 📄 License and third-party software
 
-Backend snapshots retain their upstream documentation and license notices. Source hashes and local compatibility changes are indexed in the [backend source records](docs/environment.md#source-versions). This checkout does not declare a repository-wide license; consult the relevant component notices and project maintainers for redistribution terms.
+- **Evaluation code:** The original WorldRoamBench evaluation toolkit (`worldroambench/`, `scripts/`, `examples/`, and `docs/`) is licensed under the [Apache License 2.0](LICENSE).
+- **Benchmark dataset:** The WorldRoamBench test suite (`worldroam.zip`) is released under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) for academic research and non-commercial evaluation. For commercial licensing or custom evaluation partnerships, please contact the project maintainers.
+- **Third-party software and pretrained weights:** Bundled backend snapshots under `third_party/` and external model checkpoints retain their respective upstream documentation and license terms (some of which restrict commercial use). Source hashes and local compatibility changes are indexed in the [backend source records](docs/environment.md#source-versions). Please review and comply with the relevant upstream licenses before redistribution or commercial use.
 
 ## 📖 Citation
 

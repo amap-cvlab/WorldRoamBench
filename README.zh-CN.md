@@ -171,9 +171,11 @@ CLI 退出码 **0** 表示请求范围内完成，**2** 表示部分完成，**1
 | [scripts/](scripts) | 环境安装与检查工具 |
 | [third_party/](third_party) | 后端快照与兼容补丁 |
 
-## 📚 第三方软件
+## 📄 许可证与第三方软件
 
-后端快照保留上游文档与许可证声明，来源哈希和本地兼容修改见[后端来源说明](docs/environment.md#source-versions)。当前仓库未声明统一的项目许可证；再分发条款请查阅各组件声明并联系项目维护者确认。
+- **评测代码**：WorldRoamBench 自研评测框架代码（`worldroambench/`、`scripts/`、`examples/` 与 `docs/`）基于 [Apache License 2.0](LICENSE) 开源。
+- **评测题库数据**：WorldRoamBench 测试题库（`worldroam.zip`）基于 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) 协议发布，仅限学术研究与非商业评测使用；如需商业授权或定制评测合作，请联系项目维护者。
+- **第三方软件与模型权重**：`third_party/` 下的后端快照及外部下载的预训练模型权重均保留其各自上游文档与许可证声明（部分组件仅限非商业使用），来源哈希和本地兼容修改见[后端来源说明](docs/environment.md#source-versions)。在再分发或商业使用前，请查阅并遵守对应上游组件的许可条款。
 
 ## 📖 引用
 
